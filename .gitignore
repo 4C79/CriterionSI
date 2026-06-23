@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Run outputs (created by eval_action40.py)
+results/
+*.log
+*.bak
+
+# Local scratch
+tmp/
+scratch/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

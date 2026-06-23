@@ -1,0 +1,19 @@
+# CriterionSI reproduction package
+# Python >= 3.10
+
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.3
+matplotlib>=3.7
+pillow>=10.0
+python-dotenv>=1.0
+torch>=2.1             # required at run time: the MDS reprojection (mds_e2e) runs on torch
+
+# LLM backend for live runs. Select it with CRITERIONSI_LLM_BACKEND=gemini|openai
+# and set the matching key in your .env (see README "Setup").
+google-genai>=0.3.0   # always required (provides the config/types objects, both backends)
+openai>=1.40          # only used when CRITERIONSI_LLM_BACKEND=openai
+
+# Optional: only to regenerate EVA-CLIP image embeddings from the raw images
+# (cache/mds_e2e/*_image_embeddings.npy are shipped; omit if you reuse them).
+open_clip_torch>=2.24
