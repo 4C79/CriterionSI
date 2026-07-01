@@ -8,10 +8,8 @@
 Author One<sup>1</sup>, Author Two<sup>1</sup>, Author Three<sup>2</sup>
 <sup>1</sup>Affiliation One &nbsp; <sup>2</sup>Affiliation Two -->
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b)](#)
+[![arXiv](https://img.shields.io/badge/arXiv-2606.28517-b31b1b)](https://arxiv.org/abs/2606.28517)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-
-<!-- arXiv link is reserved above and will be filled in on publication. -->
 
 </div>
 
