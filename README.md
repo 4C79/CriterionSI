@@ -101,11 +101,11 @@ and an 80-image triattr subset of [AwA2](https://cvml.ista.ac.at/AwA2/).
 If you find CriterionSI useful, please cite our paper:
 
 ```bibtex
-@inproceedings{criterionsi2026,
-  title     = {Drag, Infer, Reproject: Grounding LLMs through Spatial Interaction for Image Clustering},
-  author    = {TODO: author list},
-  booktitle = {IEEE Visualization Conference (VIS) — Short Papers},
-  year      = {2026},
+@article{liu2026drag,
+  title={Drag, Infer, Reproject: Grounding LLMs through Spatial Interaction for Image Clustering},
+  author={Liu, Yang and Tang, Xuxin and Xu, Jiahao and North, Chris},
+  journal={arXiv preprint arXiv:2606.28517},
+  year={2026}
 }
 ```
 
